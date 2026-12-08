@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f3f2ed">
-  <title>GRAIN Scale — Kadeem Alexander</title>
-  <meta name="description" content="A Wi-Fi filament scale that brings spool weight into the print-shop workflow.">
+  <title>GRAIN &amp; Scale — Kadeem Alexander</title>
+  <meta name="description" content="A 700+ test Rust printer/calibration service paired with an ESP32 Wi-Fi filament scale for shop-floor material tracking.">
   <link rel="canonical" href="https://kadeem.nyc/grain-scale/">
-  <meta property="og:title" content="GRAIN Scale — Kadeem Alexander">
-  <meta property="og:description" content="A Wi-Fi filament scale that brings spool weight into the print-shop workflow.">
+  <meta property="og:title" content="GRAIN &amp; Scale — Kadeem Alexander">
+  <meta property="og:description" content="A 700+ test Rust printer/calibration service paired with an ESP32 Wi-Fi filament scale for shop-floor material tracking.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://kadeem.nyc/assets/grain-scale--enclosure-assembly.webp">
   <link rel="icon" href="/assets/portfolio-icon.png" type="image/png" sizes="64x64">
-  <link rel="stylesheet" href="/style.css?v=3a87b5c93f">
-  <script src="/site.js?v=3a87b5c93f" defer></script>
+  <link rel="stylesheet" href="/style.css?v=b09122394b">
+  <script src="/site.js?v=b09122394b" defer></script>
 
 
 </head>
-<body id="top" data-projects="nashra sail mono panelini varyn grain-scale apple oto hearth swifty stratus">
+<body id="top" data-projects="nashra sail varyn oto grain-scale apple mono swifty hearth panelini stratus">
   <a class="skip" href="#main">Skip to content</a><header class="site-header">
   <div class="wrap header-row">
     <a class="signature" href="/" aria-label="Kadeem Alexander home">
@@ -35,9 +35,9 @@
 <main id="main" class="wrap case">
   <a class="back mono" href="/#work">All work</a>
   <div class="case-heading">
-    <p class="mono case-category">Greyfold <span>/</span> Embedded systems</p>
-    <h1>GRAIN Scale</h1>
-    <p>A Wi-Fi filament scale that brings spool weight into the print-shop workflow.</p>
+    <p class="mono case-category">Greyfold <span>/</span> Embedded &amp; fabrication stack</p>
+    <h1>GRAIN &amp; Scale</h1>
+    <p>A 700+ test Rust printer/calibration service paired with an ESP32 Wi-Fi filament scale for shop-floor material tracking.</p>
   </div>
   <figure class="case-figure">
     <div class="case-media media-grain-scale"><img src="/assets/grain-scale--enclosure-assembly.webp" alt="CAD assembly of the GRAIN filament scale enclosure and patterned platform" width="1024" height="1024" fetchpriority="high" decoding="async"></div>
@@ -46,15 +46,15 @@
   <div class="case-story">
     <aside aria-label="Project details">
       <dl>
-        <div><dt class="mono">Role</dt><dd>Enclosure, electronics &amp; firmware</dd></div>
+        <div><dt class="mono">Role</dt><dd>Enclosure, electronics, firmware &amp; Rust service</dd></div>
         <div><dt class="mono">Context</dt><dd>Greyfold</dd></div>
         <div><dt class="mono">Status</dt><dd>Prototype</dd></div>
       </dl>
 
     </aside>
-    <article aria-label="Case study"><section><h2>Knowing what’s left on a spool</h2><p>I designed a printed enclosure and integrated a load cell, HX711 amplifier, and ESP32 so spool weight can be read over Wi-Fi. The measurement can feed a tool that subtracts the empty spool weight.</p></section><section><h2>Getting a reliable reading</h2><p>Wi-Fi interrupts interfered with the timing of the amplifier read. I protected the clocked read in the firmware and checked large changes over consecutive samples before accepting them.</p></section></article>
+    <article aria-label="Case study"><section><h2>Knowing what’s left on a spool</h2><p>I designed a printed enclosure and integrated a load cell, HX711 amplifier, and ESP32 so spool weight can be read over Wi-Fi. The measurement feeds directly into GRAIN and Forge, subtracting empty spool weight automatically.</p></section><section><h2>Getting a reliable reading</h2><p>Wi-Fi interrupts interfered with the timing of the amplifier read. I protected the clocked read in firmware and filtered large jumps over consecutive samples before accepting a stable reading.</p></section><section><h2>Local-first printer control</h2><p>GRAIN connects local Bambu printers, filament calibration workflows, spool inventory, and MCP tooling in a local Rust service backed by SQLite and over 700 automated tests.</p></section></article>
   </div>
-  <div class="case-gallery"><figure><img src="/assets/forge--spool-weighing.webp" alt="Forge screen with gross weight, empty spool weight, and remaining filament" width="1500" height="960" loading="eager" decoding="async"><figcaption class="mono">Spool weighing in Forge.</figcaption></figure></div>
+  <div class="case-gallery"><figure><img src="/assets/grain--printer-ui.png" alt="Forge live printer status interface showing nozzle, bed, humidity, and filament slots" width="2880" height="1800" loading="eager" decoding="async"><figcaption class="mono">Live printer telemetry in Forge.</figcaption></figure><figure><img src="/assets/forge--spool-weighing.webp" alt="Forge screen with gross weight, empty spool weight, and remaining filament" width="1500" height="960" loading="eager" decoding="async"><figcaption class="mono">Spool weighing in Forge.</figcaption></figure><figure><img src="/assets/grain--architecture.png" alt="GRAIN local-first system architecture connecting clients, actions, approvals, calibration, and printers" width="3680" height="1800" loading="eager" decoding="async"><figcaption class="mono">GRAIN system architecture.</figcaption></figure></div>
   <nav class="case-next" aria-label="Next project">
     <a href="/apple/"><span class="mono">Next project</span><strong>Interconnect &amp; Reliability</strong><span class="work-open" aria-hidden="true">+</span></a>
   </nav>

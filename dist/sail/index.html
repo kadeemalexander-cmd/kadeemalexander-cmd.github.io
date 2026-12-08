@@ -5,19 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f3f2ed">
   <title>SAIL — Kadeem Alexander</title>
-  <meta name="description" content="A manufacturing system that connects printers, parts, inventory, and assembly.">
+  <meta name="description" content="Full-stack manufacturing execution connecting printers, plate-clear safety interlocks, inventory, and assembly at 200+ prints a day.">
   <link rel="canonical" href="https://kadeem.nyc/sail/">
   <meta property="og:title" content="SAIL — Kadeem Alexander">
-  <meta property="og:description" content="A manufacturing system that connects printers, parts, inventory, and assembly.">
+  <meta property="og:description" content="Full-stack manufacturing execution connecting printers, plate-clear safety interlocks, inventory, and assembly at 200+ prints a day.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://kadeem.nyc/assets/nashra--quad-exploded.webp">
   <link rel="icon" href="/assets/portfolio-icon.png" type="image/png" sizes="64x64">
-  <link rel="stylesheet" href="/style.css?v=3a87b5c93f">
-  <script src="/site.js?v=3a87b5c93f" defer></script>
+  <link rel="stylesheet" href="/style.css?v=b09122394b">
+  <script src="/site.js?v=b09122394b" defer></script>
 
 
 </head>
-<body id="top" data-projects="nashra sail mono panelini varyn grain-scale apple oto hearth swifty stratus">
+<body id="top" data-projects="nashra sail varyn oto grain-scale apple mono swifty hearth panelini stratus">
   <a class="skip" href="#main">Skip to content</a><header class="site-header">
   <div class="wrap header-row">
     <a class="signature" href="/" aria-label="Kadeem Alexander home">
@@ -37,30 +37,30 @@
   <div class="case-heading">
     <p class="mono case-category">Near Space Labs <span>/</span> Manufacturing software</p>
     <h1>SAIL</h1>
-    <p>A manufacturing system that connects printers, parts, inventory, and assembly.</p>
+    <p>Full-stack manufacturing execution connecting printers, plate-clear safety interlocks, inventory, and assembly at 200+ prints a day.</p>
   </div>
   <figure class="case-figure">
     <div class="case-media media-sail"><div class="sail-plate">
-  <div class="plate-top mono"><span>Manufacturing execution</span><span>Near Space Labs</span></div>
+  <div class="plate-top mono"><span>MES &amp; Edge Bridge</span><span>200+ prints / day</span></div>
   <div class="sail-lockup"><img src="/assets/sail-mark.svg" width="60" height="60" alt=""><span>SAIL</span></div>
-  <div class="sail-flow mono"><span>Queue</span><span>Print</span><span>Inventory</span><span>Assembly</span></div>
+  <div class="sail-flow mono"><span>Queue</span><span>Plate check</span><span>Inventory</span><span>Assembly</span></div>
 </div></div>
-    <figcaption class="mono">Simplified workflow from print queue to assembly.</figcaption>
+    <figcaption class="mono">Print-floor execution from queue and plate-clear interlock to stock and assembly.</figcaption>
   </figure>
   <div class="case-story">
     <aside aria-label="Project details">
       <dl>
-        <div><dt class="mono">Role</dt><dd>Product design &amp; software development</dd></div>
+        <div><dt class="mono">Role</dt><dd>Architecture, hardware bridge &amp; software</dd></div>
         <div><dt class="mono">Context</dt><dd>Near Space Labs</dd></div>
         <div><dt class="mono">Status</dt><dd>In production</dd></div>
       </dl>
 
     </aside>
-    <article aria-label="Case study"><section><h2>Start with the print floor</h2><p>I started SAIL to follow a part from the print queue through inventory and assembly. Working on the floor gave me a direct view of which decisions took too many tools and where information got lost.</p></section><section><h2>Build around a physical check</h2><p>Before a print starts, someone has to confirm the build plate is clear. I built that check into the workflow across the operator interface and local printer connection.</p><p>A printer’s status is one part of the picture. SAIL connects the prepared file, part revision, print run, and stock record so operators can follow what happened after the job ends.</p></section></article>
+    <article aria-label="Case study"><section><h2>Start with the print floor</h2><p>I built SAIL to follow a flight part from the print queue through inventory and assembly across a 4-printer farm running 200+ prints a day. Working on the floor showed exactly which handoffs broke across separate tools.</p></section><section><h2>Build around a physical check</h2><p>Before a print starts, someone or an automated cycle has to confirm the build plate is clear. I built that safety interlock directly into the operator interface and offline-resilient Windows/SQLite edge bridge controlling LAN Bambu and Klipper printers over MQTT/TLS and FTPS.</p><p>A printer’s status is one part of the picture. SAIL connects the sliced file, part revision, print run, low-latency WebRTC chamber cameras, and stock record so operators can trace every part after the job ends.</p></section></article>
   </div>
   <div class="case-gallery"><figure><img src="/assets/sail--portfolio-workflow.svg" alt="Print queue, printer farm, part stock, and field use" width="900" height="110" loading="eager" decoding="async"><figcaption class="mono">Print-floor workflow.</figcaption></figure></div>
   <nav class="case-next" aria-label="Next project">
-    <a href="/mono/"><span class="mono">Next project</span><strong>MONO</strong><span class="work-open" aria-hidden="true">+</span></a>
+    <a href="/varyn/"><span class="mono">Next project</span><strong>Varyn</strong><span class="work-open" aria-hidden="true">+</span></a>
   </nav>
 </main><footer id="contact" class="site-footer">
   <div class="wrap">

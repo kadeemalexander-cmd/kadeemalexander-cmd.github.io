@@ -88,15 +88,19 @@ def plate(project, *, eager=False, decorative=False):
     slug = project["slug"]
     if slug == "sail":
         return '''<div class="sail-plate">
-  <div class="plate-top mono"><span>Manufacturing execution</span><span>Near Space Labs</span></div>
+  <div class="plate-top mono"><span>MES &amp; Edge Bridge</span><span>200+ prints / day</span></div>
   <div class="sail-lockup"><img src="/assets/sail-mark.svg" width="60" height="60" alt=""><span>SAIL</span></div>
-  <div class="sail-flow mono"><span>Queue</span><span>Print</span><span>Inventory</span><span>Assembly</span></div>
+  <div class="sail-flow mono"><span>Queue</span><span>Plate check</span><span>Inventory</span><span>Assembly</span></div>
 </div>'''
     if slug == "apple":
         return '''<div class="apple-plate">
-  <div class="plate-top mono"><span>Mechanical testing</span><span>Interconnects</span></div>
-  <div class="connector" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-  <div class="apple-spec mono"><span>Tension</span><span>Shear</span></div>
+  <div class="plate-top mono"><span>Apple · Interconnect PD</span><span>Vision Pro · iPhone · iPad</span></div>
+  <div class="apple-metrics">
+    <div><strong>&minus;42%</strong><span class="mono">USB-C test cycle</span></div>
+    <div><strong>+20%</strong><span class="mono">Magnet retention</span></div>
+    <div><strong>&minus;30%</strong><span class="mono">EVT rework time</span></div>
+  </div>
+  <div class="apple-spec mono"><span>Automated tensile &amp; shear</span><span>FPC rework SOP</span></div>
 </div>'''
     return picture(project["media"], eager=eager, decorative=decorative)
 
@@ -162,8 +166,9 @@ def render_home():
     <section id="about" class="about" aria-labelledby="about-heading">
       <h2 id="about-heading">About me</h2>
       <div class="about-copy">
-        <p>I’m a mechatronics engineer and industrial designer based in Queens, New York. I like working where the screen meets the shop floor.</p>
-        <p>At Near Space Labs I work across hardware, manufacturing, and flight operations. Before that I worked on interconnects and reliability at Apple. I also founded Greyfold, where I develop modular products through CAD, fabrication, and hands-on testing.</p>
+        <p>I’m a mechatronics engineer and industrial designer based in Queens, New York. I build where hardware, manufacturing floors, and embedded software meet.</p>
+        <p>At Near Space Labs I run flight-hardware reliability and built SAIL, a full-stack manufacturing execution system driving 200+ prints a day and supporting 100+ stratospheric imaging drones. Before that I spent 3.5 years at Apple, including Interconnect Product Design where I automated USB-C tensile and shear test rigs (cutting cycle time 42%), ran a 50-user magnet-retention study, and authored EVT flex-circuit rework SOPs.</p>
+        <p>Through Greyfold I develop modular physical products end to end in Fusion 360 and build123d, alongside GRAIN, a 700+ test Rust fabrication and printer-calibration stack.</p>
       </div>
     </section>
   </div>

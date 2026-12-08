@@ -11,13 +11,13 @@
 ## Projects
 
 - [NASHRA](https://kadeem.nyc/nashra/) (Greyfold / Product design): A modular propagation system that lets roots breathe and seedlings release from below.
-- [SAIL](https://kadeem.nyc/sail/) (Near Space Labs / Manufacturing software): A manufacturing system that connects printers, parts, inventory, and assembly.
-- [MONO](https://kadeem.nyc/mono/) (Greyfold / Product design): A modular growing enclosure developed through CAD, printed prototypes, and fit studies.
+- [SAIL](https://kadeem.nyc/sail/) (Near Space Labs / Manufacturing software): Full-stack manufacturing execution connecting printers, plate-clear safety interlocks, inventory, and assembly at 200+ prints a day.
+- [Varyn](https://kadeem.nyc/varyn/) (Greyfold / Mechanical design & FEA): A printed wall shelf and moss mount validated with a 10 kg wall-contact structural FEA study.
+- [OTO](https://kadeem.nyc/oto/) (Vaughn College / Mechatronics): A motorized whiteboard cleaner built around a printed rack-and-pinion drive, NEMA 17 stepper, and Arduino control on a $137 BOM.
+- [GRAIN & Scale](https://kadeem.nyc/grain-scale/) (Greyfold / Embedded & fabrication stack): A 700+ test Rust printer/calibration service paired with an ESP32 Wi-Fi filament scale for shop-floor material tracking.
+- [Interconnect & Reliability](https://kadeem.nyc/apple/) (Apple / Hardware validation): Automated USB-C connector tensile and shear testing (-42% cycle time), magnet retention, and EVT flex-circuit rework.
+- [MONO](https://kadeem.nyc/mono/) (Greyfold / Product design): A modular growing enclosure developed through parametric CAD, printed prototypes, and press-fit magnet tolerance studies.
+- [Swifty Fleet & Hatch-Lock](https://kadeem.nyc/swifty/) (Near Space Labs / Flight hardware): Flight-hardware refurbishment across 100+ imaging drones and a printed hatch-lock redesign informed by recurring fracture analysis.
+- [Hearth](https://kadeem.nyc/hearth/) (Independent project / Interface & embedded design): A physical ESP32-S3 rotary controller and local Node/SQLite interface for home climate.
 - [Panelini](https://kadeem.nyc/panelini/) (Works Lab / macOS utilities): Small Mac menu-bar apps with a shared identity. Lista keeps a checklist close, and Priva hides the display on demand.
-- [Varyn](https://kadeem.nyc/varyn/) (Greyfold / Mechanical design): A printed wall shelf and moss mount, with structural analysis of the wall interface.
-- [GRAIN Scale](https://kadeem.nyc/grain-scale/) (Greyfold / Embedded systems): A Wi-Fi filament scale that brings spool weight into the print-shop workflow.
-- [Interconnect & Reliability](https://kadeem.nyc/apple/) (Apple / Hardware validation): Connector load testing, magnet retention, and flexible circuit rework.
-- [OTO](https://kadeem.nyc/oto/) (Vaughn College / Mechatronics): A whiteboard cleaner built around a printed rack, a motorized carriage, and Arduino control.
-- [Hearth](https://kadeem.nyc/hearth/) (Independent project / Interface & embedded design): A physical rotary controller and local interface for home climate.
-- [Swifty Fleet & Hatch-Lock](https://kadeem.nyc/swifty/) (Near Space Labs / Flight hardware): Flight-hardware refurbishment and a printed hatch-lock redesign informed by a recurring fracture.
-- [Stratus](https://kadeem.nyc/stratus/) (Independent tool / Operations software): A single view for following shipments, equipment, maintenance, and schedules.
+- [Stratus](https://kadeem.nyc/stratus/) (Independent tool / Operations software): A 5-service operations hub on React and Node for tracking shipments, equipment, maintenance, and schedules.

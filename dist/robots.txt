@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /somana/
+Sitemap: https://kadeem.nyc/sitemap.xml

@@ -1,0 +1,25 @@
+# Kadeem Alexander
+
+> Mechatronics engineer and industrial designer based in Queens, NY. Hardware, manufacturing systems, embedded firmware, and operations software.
+
+- Website: https://kadeem.nyc
+- Resume (PDF): https://kadeem.nyc/resume.pdf
+- Email: kadeemalexander00@icloud.com
+- LinkedIn: https://www.linkedin.com/in/kadeemalexander
+- GitHub: https://github.com/Works-Lab
+
+## Projects
+
+- [NASHRA](https://kadeem.nyc/nashra/) (Greyfold / Product design): A modular propagation system that lets roots breathe and seedlings release from below.
+- [SAIL](https://kadeem.nyc/sail/) (Near Space Labs / Manufacturing software): A manufacturing system that connects printers, parts, inventory, and assembly.
+- [MONO](https://kadeem.nyc/mono/) (Greyfold / Product design): A modular growing enclosure developed through CAD, printed prototypes, and fit studies.
+- [Panelini](https://kadeem.nyc/panelini/) (Works Lab / macOS utilities): Small Mac menu-bar apps with a shared identity. Lista keeps a checklist close, and Priva hides the display on demand.
+- [Varyn](https://kadeem.nyc/varyn/) (Greyfold / Mechanical design): A printed wall shelf and moss mount, with structural analysis of the wall interface.
+- [GRAIN Scale](https://kadeem.nyc/grain-scale/) (Greyfold / Embedded systems): A Wi-Fi filament scale that brings spool weight into the print-shop workflow.
+- [Interconnect & Reliability](https://kadeem.nyc/apple/) (Apple / Hardware validation): Connector load testing, magnet retention, and flexible circuit rework.
+- [OTO](https://kadeem.nyc/oto/) (Vaughn College / Mechatronics): A whiteboard cleaner built around a printed rack, a motorized carriage, and Arduino control.
+- [JONI](https://kadeem.nyc/joni/) (Greyfold / Product design): A configurable planter family built around common nursery pot sizes.
+- [Hearth](https://kadeem.nyc/hearth/) (Independent project / Interface & embedded design): A physical rotary controller and local interface for home climate.
+- [Swifty Fleet & Hatch-Lock](https://kadeem.nyc/swifty/) (Near Space Labs / Flight hardware): Flight-hardware refurbishment and a printed hatch-lock redesign informed by a recurring fracture.
+- [Stratus](https://kadeem.nyc/stratus/) (Independent tool / Operations software): A single view for following shipments, equipment, maintenance, and schedules.
+- [Gallery](https://kadeem.nyc/gallery/): Prototypes, renders, and process images.

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dia desk-only" viewBox="0 55 560 120" style="max-width:560px" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" role="img" aria-label="Inspect, refurbish or rebuild, return to flight">
+                    <g class="bx"><rect x="5" y="70" width="150" height="90" rx="18"/><rect x="205" y="70" width="150" height="90" rx="18"/><rect x="405" y="70" width="150" height="90" rx="18"/></g>
+                    <g class="t1" font-size="17"><text x="80" y="121">Inspect</text><text x="280" y="111">Refurbish</text><text x="280" y="132">or rebuild</text><text x="480" y="111">Return</text><text x="480" y="132">to flight</text></g>
+                    <g class="ln"><path d="M165 115h28"/><path d="M365 115h28"/></g>
+                    <g class="ah"><path d="M191 110l8 5-8 5z"/><path d="M391 110l8 5-8 5z"/></g>
+                    
+                  <style>.dia .bx{fill:#ffffff;stroke:#d2d2d7}.dia .t1{fill:#1d1d1f;font-weight:600}.dia .t2{fill:#6e6e73}.dia .ln{stroke:#86868b;stroke-width:1.5;fill:none}.dia .ah{fill:#86868b}.dia .layer{stroke:#d2d2d7;stroke-width:1}.dia .part{fill:#ffffff;stroke:#1d1d1f;stroke-width:1.5}.dia .weak{stroke:#1d1d1f;stroke-width:2;stroke-dasharray:5 4}</style></svg>

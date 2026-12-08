@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dia desk-only" viewBox="0 0 900 110" style="max-width:900px" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" role="img" aria-label="Print queue to printer farm to part stock to field use">
+                  <g class="bx"><rect x="10" y="5" width="174" height="100" rx="18"/><rect x="248" y="5" width="174" height="100" rx="18"/><rect x="486" y="5" width="174" height="100" rx="18"/><rect x="724" y="5" width="174" height="100" rx="18"/></g>
+                  <g class="t1" font-size="18"><text x="97" y="50">Print queue</text><text x="335" y="50">Printer farm</text><text x="573" y="50">Part stock</text><text x="811" y="50">Field use</text></g>
+                  <g class="t2" font-size="15"><text x="97" y="76">Job scheduling</text><text x="335" y="76">Production</text><text x="573" y="76">Inventory</text><text x="811" y="76">Hardware service</text></g>
+                  <g class="ln"><path d="M196 55h34"/><path d="M434 55h34"/><path d="M672 55h34"/></g>
+                  <g class="ah"><path d="M228 50l8 5-8 5z"/><path d="M466 50l8 5-8 5z"/><path d="M704 50l8 5-8 5z"/></g>
+                <style>.dia .bx{fill:#ffffff;stroke:#d2d2d7}.dia .t1{fill:#1d1d1f;font-weight:600}.dia .t2{fill:#6e6e73}.dia .ln{stroke:#86868b;stroke-width:1.5;fill:none}.dia .ah{fill:#86868b}.dia .layer{stroke:#d2d2d7;stroke-width:1}.dia .part{fill:#ffffff;stroke:#1d1d1f;stroke-width:1.5}.dia .weak{stroke:#1d1d1f;stroke-width:2;stroke-dasharray:5 4}</style></svg>

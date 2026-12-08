@@ -170,25 +170,6 @@ PROJECTS = [
         ],
     ),
     dict(
-        slug="joni", name="JONI", category="Product design", context="Greyfold",
-        description="A configurable planter family built around common nursery pot sizes.",
-        role="Parametric design & fabrication", status="Prototype", featured=True,
-        media=("joni--assembled-medium.webp", "Assembled medium-size JONI planter design", 1536, 853),
-        caption="Medium assembled JONI from the Rev B design.",
-        sections=[
-            ("One model, three sizes", [
-                "I built JONI in build123d around 4, 6, and 8-inch nursery pots. The parametric model keeps the part family related as inner clearances and dimensions change.",
-            ]),
-            ("Working with the print process", [
-                "I designed the Rev B parts to print without supports. The assembly drawings give each part a place and show what changes across the size family.",
-            ]),
-        ],
-        gallery=[
-            (("joni--assembly-drawing.webp", "JONI Rev B parametric assembly drawing", 1440, 1080),
-             "Rev B assembly drawing."),
-        ],
-    ),
-    dict(
         slug="hearth", name="Hearth", category="Interface & embedded design", context="Independent project",
         description="A physical rotary controller and local interface for home climate.",
         role="Interface, firmware & integration", status="Prototype", indexed=True,

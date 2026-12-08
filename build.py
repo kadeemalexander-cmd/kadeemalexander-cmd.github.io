@@ -43,9 +43,8 @@ def head(title, description, path, social_image="nashra--quad-exploded.webp", *,
 <body id="top" data-projects="{PROJECT_SLUGS}">
   <a class="skip" href="#main">Skip to content</a>'''
 
-def header(gallery=False):
-    current = ' aria-current="page"' if gallery else ""
-    return f'''<header class="site-header">
+def header():
+    return '''<header class="site-header">
   <div class="wrap header-row">
     <a class="signature" href="/" aria-label="Kadeem Alexander home">
       <img class="signature-mark" src="/assets/portfolio-logo.png" alt="" width="160" height="160">
@@ -53,8 +52,8 @@ def header(gallery=False):
     </a>
     <nav class="site-nav" aria-label="Main navigation">
       <a href="/#work">Work</a>
-      <a href="/gallery/"{current}>Gallery</a>
       <a href="/#about">About</a>
+      <a href="/resume.pdf">Resume</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -133,7 +132,7 @@ def render_home():
         <p class="hero-intro">I’m Kadeem Alexander. I design products, make parts, and build the software that helps people make things.</p>
         <div class="hero-actions">
           <a class="button work-cta" href="#work">Explore my work</a>
-          <a class="text-link" href="/gallery/">Browse the gallery</a>
+          <a class="text-link" href="/resume.pdf">Download resume (PDF)</a>
         </div>
       </div>
       <a class="hero-product" href="/nashra/" aria-label="Explore NASHRA by Greyfold">
@@ -170,47 +169,6 @@ def render_home():
   </div>
 </main>'''
     return head("Kadeem Alexander — Mechatronics & Product Design", DESCRIPTION, "/") + header() + content + footer()
-
-def render_gallery():
-    return head("Gallery — Kadeem Alexander", "Prototypes, renders, and details from projects by Kadeem Alexander.", "/gallery/", extra="gallery") + header(gallery=True) + '''
-<main id="main" class="wrap gallery-page">
-  <header class="gallery-intro">
-    <h1>Things I’ve made<span>.</span></h1>
-    <p>Prototypes, renders, and details from the work.</p>
-  </header>
-  <div class="gallery-controls">
-    <div id="gallery-filters" class="gallery-filters" aria-label="Filter gallery"></div>
-    <p id="gallery-status" class="mono" role="status"></p>
-  </div>
-  <div id="gallery-grid" class="gallery-grid"></div>
-  <div class="gallery-tail">
-    <button type="button" id="gallery-more" class="button button-orange" hidden>More images</button>
-    <span id="gallery-sentinel" aria-hidden="true"></span>
-  </div>
-  <noscript><p>Enable JavaScript to browse the gallery. <a href="/#work">View the case studies</a>.</p></noscript>
-</main>
-<dialog id="gallery-viewer" class="gallery-viewer" aria-labelledby="gallery-viewer-title">
-  <div class="viewer-top">
-    <button type="button" id="viewer-prev" aria-label="Previous image">Previous</button>
-    <button type="button" id="viewer-next" aria-label="Next image">Next</button>
-    <form method="dialog"><button type="submit">Close</button></form>
-  </div>
-  <img id="gallery-viewer-image" alt="">
-  <div class="viewer-caption">
-    <div><h2 id="gallery-viewer-title"></h2><p id="gallery-viewer-credit"></p></div>
-    <a id="gallery-viewer-project" class="text-link" hidden>View project</a>
-  </div>
-</dialog>''' + footer()
-
-def render_gallery_studio():
-    return head("Manage gallery — Kadeem Alexander", "Review and publish gallery images.", "/gallery/manage/", extra="gallery-studio", noindex=True) + header() + '''
-<main id="main" class="wrap gallery-studio-page">
-  <header class="gallery-studio-heading">
-    <a class="text-link" href="/gallery/">View the gallery</a>
-    <h1>Manage gallery</h1>
-  </header>
-  <section id="gallery-studio" aria-label="Manage gallery"></section>
-</main>''' + footer()
 
 def render_case(project, following):
     slug = project["slug"]
@@ -454,12 +412,10 @@ def render_llms_txt():
     ]
     for p in PROJECTS:
         lines.append(f'- [{p["name"]}]({ORIGIN}/{p["slug"]}/) ({p["context"]} / {p["category"]}): {p["description"]}')
-    lines.append(f"- [Gallery]({ORIGIN}/gallery/): Prototypes, renders, and process images.")
     return "\n".join(lines) + "\n"
 
 def main():
     write("index.html", render_home())
-    write("gallery/index.html", render_gallery())
     write("somana/index.html", render_somana())
     for index, project in enumerate(PROJECTS):
         following = PROJECTS[(index + 1) % len(PROJECTS)]
@@ -468,7 +424,7 @@ def main():
           '<main id="main" class="wrap not-found"><h1>Page not found.</h1><a class="button" href="/">Return to the portfolio</a></main>' + footer())
     write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /somana/\nSitemap: {ORIGIN}/sitemap.xml\n")
     write("llms.txt", render_llms_txt())
-    urls = ["/", "/gallery/"] + [f'/{project["slug"]}/' for project in PROJECTS]
+    urls = ["/"] + [f'/{project["slug"]}/' for project in PROJECTS]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
           "".join(f"  <url><loc>{ORIGIN}{path}</loc></url>\n" for path in urls) + "</urlset>\n")

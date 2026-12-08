@@ -18,8 +18,6 @@
 - [GRAIN Scale](https://kadeem.nyc/grain-scale/) (Greyfold / Embedded systems): A Wi-Fi filament scale that brings spool weight into the print-shop workflow.
 - [Interconnect & Reliability](https://kadeem.nyc/apple/) (Apple / Hardware validation): Connector load testing, magnet retention, and flexible circuit rework.
 - [OTO](https://kadeem.nyc/oto/) (Vaughn College / Mechatronics): A whiteboard cleaner built around a printed rack, a motorized carriage, and Arduino control.
-- [JONI](https://kadeem.nyc/joni/) (Greyfold / Product design): A configurable planter family built around common nursery pot sizes.
 - [Hearth](https://kadeem.nyc/hearth/) (Independent project / Interface & embedded design): A physical rotary controller and local interface for home climate.
 - [Swifty Fleet & Hatch-Lock](https://kadeem.nyc/swifty/) (Near Space Labs / Flight hardware): Flight-hardware refurbishment and a printed hatch-lock redesign informed by a recurring fracture.
 - [Stratus](https://kadeem.nyc/stratus/) (Independent tool / Operations software): A single view for following shipments, equipment, maintenance, and schedules.
-- [Gallery](https://kadeem.nyc/gallery/): Prototypes, renders, and process images.

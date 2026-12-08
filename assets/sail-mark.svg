@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="280 0 580 580" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SAIL">
+  <defs>
+    <clipPath id="sail-favicon-clip">
+      <path d="M 326 289 L 558 258 L 590 247 L 605 231 L 607 217 L 602 195 L 590 171 L 573 147 L 530 101 L 436 18 L 443 17 L 492 33 L 552 61 L 631 112 L 688 164 L 716 199 L 724 214 L 728 231 L 722 256 L 748 259 L 768 266 L 794 284 L 802 293 L 789 294 L 774 305 L 748 316 L 722 319 L 728 342 L 725 357 L 715 377 L 673 428 L 620 474 L 573 506 L 531 530 L 475 555 L 436 566 L 509 499 L 566 438 L 586 410 L 601 382 L 607 359 L 605 345 L 590 329 L 565 320 L 326 289 Z" />
+    </clipPath>
+    <style>
+      .body { fill: #061b38; stroke: #f5ecd8; stroke-width: 16; stroke-linejoin: round; paint-order: stroke fill; }
+      .band { fill: #16a34a; }
+      @media (prefers-color-scheme: dark) {
+        .body { fill: #f5ecd8; stroke: #061b38; }
+      }
+    </style>
+  </defs>
+  <path class="body" d="M 326 289 L 558 258 L 590 247 L 605 231 L 607 217 L 602 195 L 590 171 L 573 147 L 530 101 L 436 18 L 443 17 L 492 33 L 552 61 L 631 112 L 688 164 L 716 199 L 724 214 L 728 231 L 722 256 L 748 259 L 768 266 L 794 284 L 802 293 L 789 294 L 774 305 L 748 316 L 722 319 L 728 342 L 725 357 L 715 377 L 673 428 L 620 474 L 573 506 L 531 530 L 475 555 L 436 566 L 509 499 L 566 438 L 586 410 L 601 382 L 607 359 L 605 345 L 590 329 L 565 320 L 326 289 Z" />
+  <rect class="band" x="495" y="262" width="35" height="52" clip-path="url(#sail-favicon-clip)" />
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dia" viewBox="0 0 520 260" style="max-width:520px" font-family="Helvetica,Arial,sans-serif" text-anchor="middle" role="img" aria-label="Upright build puts the boss root on a layer boundary; a horizontal build runs layers through the root">
+                    <g>
+                      <rect class="part" x="40" y="150" width="180" height="40" rx="4"/>
+                      <rect class="part" x="110" y="60" width="40" height="90" rx="3"/>
+                      <g class="layer"><path d="M40 160h180M40 170h180M40 180h180M110 70h40M110 80h40M110 90h40M110 100h40M110 110h40M110 120h40M110 130h40M110 140h40"/></g>
+                      <path class="weak" d="M96 150h68"/>
+                      <text class="t1" x="130" y="222" font-size="19">Upright build</text>
+                      <text class="t2" x="130" y="246" font-size="17">root sits on a layer line</text>
+                    </g>
+                    <g>
+                      <rect class="part" x="330" y="50" width="40" height="150" rx="4"/>
+                      <rect class="part" x="370" y="105" width="90" height="40" rx="3"/>
+                      <g class="layer"><path d="M330 60h40M330 70h40M330 80h40M330 90h40M330 100h40M330 110h130M330 120h130M330 130h130M330 140h130M330 150h40M330 160h40M330 170h40M330 180h40M330 190h40"/></g>
+                      <text class="t1" x="395" y="222" font-size="19">Horizontal build</text>
+                      <text class="t2" x="395" y="246" font-size="17">layers run through the root</text>
+                    </g>
+                  <style>.dia .bx{fill:#ffffff;stroke:#d2d2d7}.dia .t1{fill:#1d1d1f;font-weight:600}.dia .t2{fill:#6e6e73}.dia .ln{stroke:#86868b;stroke-width:1.5;fill:none}.dia .ah{fill:#86868b}.dia .layer{stroke:#d2d2d7;stroke-width:1}.dia .part{fill:#ffffff;stroke:#1d1d1f;stroke-width:1.5}.dia .weak{stroke:#1d1d1f;stroke-width:2;stroke-dasharray:5 4}</style></svg>

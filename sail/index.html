@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f2ed">
+  <title>SAIL — Kadeem Alexander</title>
+  <meta name="description" content="Full-stack manufacturing execution connecting printers, plate-clear safety interlocks, inventory, and assembly at 200+ prints a day.">
+  <link rel="canonical" href="https://kadeem.nyc/sail/">
+  <meta property="og:title" content="SAIL — Kadeem Alexander">
+  <meta property="og:description" content="Full-stack manufacturing execution connecting printers, plate-clear safety interlocks, inventory, and assembly at 200+ prints a day.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://kadeem.nyc/assets/nashra--quad-exploded.webp">
+  <link rel="icon" href="/assets/portfolio-icon.png" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="/style.css?v=9c77944db7">
+  <script src="/site.js?v=9c77944db7" defer></script>
+
+
+</head>
+<body id="top" data-projects="nashra sail varyn oto grain-scale apple mono swifty hearth panelini stratus">
+  <a class="skip" href="#main">Skip to content</a><header class="site-header">
+  <div class="wrap header-row">
+    <a class="signature" href="/" aria-label="Kadeem Alexander home">
+      <img class="signature-mark" src="/assets/portfolio-logo.png" alt="" width="160" height="160">
+      <span>Kadeem Alexander</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/#work">Work</a>
+      <a href="/#about">About</a>
+      <a href="/resume.pdf">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap case">
+  <a class="back mono" href="/#work">All work</a>
+  <div class="case-heading">
+    <p class="mono case-category">Near Space Labs <span>/</span> Manufacturing software</p>
+    <h1>SAIL</h1>
+    <p>Full-stack manufacturing execution connecting printers, plate-clear safety interlocks, inventory, and assembly at 200+ prints a day.</p>
+  </div>
+  <figure class="case-figure">
+    <div class="case-media media-sail"><img src="/assets/sail-real-screen.png" alt="SAIL live printer control interface with WebRTC chamber camera, unload interlock, AMS filaments, nozzle setup, and Print Eye" width="1440" height="900" fetchpriority="high" decoding="async"></div>
+    <figcaption class="mono">SAIL live printer control view with WebRTC chamber camera, unload interlock, power telemetry, and Print Eye.</figcaption>
+  </figure>
+  <div class="case-story">
+    <aside aria-label="Project details">
+      <dl>
+        <div><dt class="mono">Role</dt><dd>Architecture, hardware bridge &amp; software</dd></div>
+        <div><dt class="mono">Context</dt><dd>Near Space Labs</dd></div>
+        <div><dt class="mono">Status</dt><dd>In production</dd></div>
+      </dl>
+
+    </aside>
+    <article aria-label="Case study"><section><h2>Start with the print floor</h2><p>I built SAIL to follow a flight part from the print queue through inventory and assembly across a 4-printer farm running 200+ prints a day. Working on the floor showed exactly which handoffs broke across separate tools.</p></section><section><h2>Build around a physical check</h2><p>Before a print starts, someone or an automated cycle has to confirm the build plate is clear. I built that safety interlock directly into the operator interface and offline-resilient Windows/SQLite edge bridge controlling LAN Bambu and Klipper printers over MQTT/TLS and FTPS.</p><p>A printer’s status is one part of the picture. SAIL connects the sliced file, part revision, print run, low-latency WebRTC chamber cameras, and stock record so operators can trace every part after the job ends.</p></section></article>
+  </div>
+  <div class="case-gallery"><figure><img src="/assets/sail--portfolio-workflow.svg" alt="Print queue, printer farm, part stock, and field use" width="900" height="110" loading="eager" decoding="async"><figcaption class="mono">Print-floor workflow.</figcaption></figure></div>
+  <nav class="case-next" aria-label="Next project">
+    <a href="/varyn/"><span class="mono">Next project</span><strong>Varyn</strong><span class="work-open" aria-hidden="true">+</span></a>
+  </nav>
+</main><footer id="contact" class="site-footer">
+  <div class="wrap">
+    <div class="footer-main">
+      <div><p class="mono footer-label">Contact</p><h2>Have a project in mind?</h2></div>
+      <a class="button button-light" href="mailto:kadeemalexander00@icloud.com">Email me</a>
+    </div>
+    <div class="footer-base">
+      <span>Kadeem Alexander <span class="footer-divider">/</span> Queens, NY</span>
+      <nav aria-label="External profiles">
+        <a href="https://www.linkedin.com/in/kadeemalexander">LinkedIn</a>
+        <a href="https://github.com/Works-Lab">Works Lab on GitHub</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

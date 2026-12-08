@@ -413,6 +413,7 @@ def render_llms_txt():
 def main():
     write("index.html", render_home())
     write("somana/index.html", render_somana())
+    write("grain-scale/index.html", '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/grain/"><link rel="canonical" href="https://kadeem.nyc/grain/">')
     for index, project in enumerate(PROJECTS):
         following = PROJECTS[(index + 1) % len(PROJECTS)]
         write(f'{project["slug"]}/index.html', render_case(project, following))

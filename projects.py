@@ -90,27 +90,25 @@ PROJECTS = [
         ],
     ),
     dict(
-        slug="grain-scale", name="GRAIN & Scale", category="Embedded & fabrication stack", context="Greyfold",
-        description="A 700+ test Rust printer/calibration service paired with an ESP32 Wi-Fi filament scale for shop-floor material tracking.",
-        role="Enclosure, electronics, firmware & Rust service", status="Prototype", featured=True,
-        media=("grain-scale--enclosure-assembly.webp", "CAD assembly of the GRAIN filament scale enclosure and patterned platform", 1024, 1024),
-        caption="CAD model of the platform and enclosure.",
+        slug="grain", name="GRAIN", category="Fabrication software", context="Greyfold",
+        description="A local-first Rust printer fleet, calibration, and shop-floor execution stack passing 700+ tests across MQTT/TLS, FTPS, SQLite, HTTP, and MCP.",
+        role="Architecture, Rust backend & operator UI", status="In development", featured=True,
+        media=("grain-printers-live.png", "GRAIN live printer dashboard showing Bambu P1S and A1 Mini status, production library, FarmLoop, and Print Eye", 2880, 2000),
+        caption="Live printer fleet, production library, and queue inside GRAIN.",
         sections=[
-            ("Knowing what’s left on a spool", [
-                "I designed a printed enclosure and integrated a load cell, HX711 amplifier, and ESP32 so spool weight can be read over Wi-Fi. The measurement feeds directly into GRAIN and Forge, subtracting empty spool weight automatically.",
+            ("Direct local printer control", [
+                "GRAIN is a local-first Rust service and operator interface built to run Bambu printers over LAN via MQTT/TLS and FTPS without cloud dependencies. Every printer state, nozzle setup, AMS slot, and active print job stays synchronized in SQLite WAL.",
             ]),
-            ("Getting a reliable reading", [
-                "Wi-Fi interrupts interfered with the timing of the amplifier read. I protected the clocked read in firmware and filtered large jumps over consecutive samples before accepting a stable reading.",
+            ("Calibration, Print Eye & FarmLoop", [
+                "Beyond basic monitoring, GRAIN manages structured filament calibration workflows, production part libraries, plate maps, automated plate-clear verification, and Print Eye camera inspection from one surface.",
             ]),
-            ("Local-first printer control", [
-                "GRAIN connects local Bambu printers, filament calibration workflows, spool inventory, and MCP tooling in a local Rust service backed by SQLite and over 700 automated tests.",
+            ("Tested, gated execution", [
+                "The backend is covered by over 700 automated tests spanning MQTT telemetry, SQLite state transitions, HTTP APIs, and MCP tooling, separating read-only planning from human-confirmed physical actions.",
             ]),
         ],
         gallery=[
-            (("grain-printers-live.png", "GRAIN live printer dashboard showing Bambu P1S and A1 Mini status, production library, and print queue", 2880, 1800),
-             "Live printer farm and production library in GRAIN."),
-            (("grain--printer-ui.png", "Forge live printer status interface showing nozzle, bed, humidity, and filament slots", 2880, 1800),
-             "Printer telemetry view in Forge."),
+            (("grain-p1s-camera.png", "GRAIN live Bambu P1S chamber camera view with plate-clear control, AMS slots, and print speed telemetry", 1440, 900),
+             "Live P1S chamber camera and printer controls in GRAIN."),
             (("grain--architecture.png", "GRAIN local-first system architecture connecting clients, actions, approvals, calibration, and printers", 3680, 1800),
              "GRAIN system architecture."),
         ],

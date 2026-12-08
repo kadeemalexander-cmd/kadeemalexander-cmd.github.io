@@ -14,7 +14,7 @@
 - [SAIL](https://kadeem.nyc/sail/) (Near Space Labs / Manufacturing software): Full-stack manufacturing execution connecting printers, plate-clear safety interlocks, inventory, and assembly at 200+ prints a day.
 - [Varyn](https://kadeem.nyc/varyn/) (Greyfold / Mechanical design & FEA): A printed wall shelf and moss mount validated with a 10 kg wall-contact structural FEA study.
 - [OTO](https://kadeem.nyc/oto/) (Vaughn College / Mechatronics): A motorized whiteboard cleaner built around a printed rack-and-pinion drive, NEMA 17 stepper, and Arduino control on a $137 BOM.
-- [GRAIN & Scale](https://kadeem.nyc/grain-scale/) (Greyfold / Embedded & fabrication stack): A 700+ test Rust printer/calibration service paired with an ESP32 Wi-Fi filament scale for shop-floor material tracking.
+- [GRAIN](https://kadeem.nyc/grain/) (Greyfold / Fabrication software): A local-first Rust printer fleet, calibration, and shop-floor execution stack passing 700+ tests across MQTT/TLS, FTPS, SQLite, HTTP, and MCP.
 - [Interconnect & Reliability](https://kadeem.nyc/apple/) (Apple / Hardware validation): Automated USB-C connector tensile and shear testing (-42% cycle time), magnet retention, and EVT flex-circuit rework.
 - [MONO](https://kadeem.nyc/mono/) (Greyfold / Product design): A modular growing enclosure developed through parametric CAD, printed prototypes, and press-fit magnet tolerance studies.
 - [Swifty Fleet & Hatch-Lock](https://kadeem.nyc/swifty/) (Near Space Labs / Flight hardware): Flight-hardware refurbishment across 100+ imaging drones and a printed hatch-lock redesign informed by recurring fracture analysis.

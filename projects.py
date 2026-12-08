@@ -32,7 +32,8 @@ PROJECTS = [
         slug="sail", name="SAIL", category="Manufacturing software", context="Near Space Labs",
         description="Full-stack manufacturing execution connecting printers, plate-clear safety interlocks, inventory, and assembly at 200+ prints a day.",
         role="Architecture, hardware bridge & software", status="In production", featured=True,
-        caption="Print-floor execution from queue and plate-clear interlock to stock and assembly.",
+        media=("sail-real-screen.png", "SAIL manufacturing execution interface showing Bridge, FarmLoop, Bambu, Alerts, and MCP controls", 1440, 900),
+        caption="SAIL operator interface and local edge bridge settings (synthetic workspace).",
         sections=[
             ("Start with the print floor", [
                 "I built SAIL to follow a flight part from the print queue through inventory and assembly across a 4-printer farm running 200+ prints a day. Working on the floor showed exactly which handoffs broke across separate tools.",
@@ -106,10 +107,10 @@ PROJECTS = [
             ]),
         ],
         gallery=[
+            (("grain-printers-live.png", "GRAIN live printer dashboard showing Bambu P1S and A1 Mini status, production library, and print queue", 2880, 1800),
+             "Live printer farm and production library in GRAIN."),
             (("grain--printer-ui.png", "Forge live printer status interface showing nozzle, bed, humidity, and filament slots", 2880, 1800),
-             "Live printer telemetry in Forge."),
-            (("forge--spool-weighing.webp", "Forge screen with gross weight, empty spool weight, and remaining filament", 1500, 960),
-             "Spool weighing in Forge."),
+             "Printer telemetry view in Forge."),
             (("grain--architecture.png", "GRAIN local-first system architecture connecting clients, actions, approvals, calibration, and printers", 3680, 1800),
              "GRAIN system architecture."),
         ],

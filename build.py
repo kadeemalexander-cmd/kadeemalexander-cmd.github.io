@@ -86,12 +86,6 @@ def picture(media, *, eager=False, decorative=False):
 
 def plate(project, *, eager=False, decorative=False):
     slug = project["slug"]
-    if slug == "sail":
-        return '''<div class="sail-plate">
-  <div class="plate-top mono"><span>MES &amp; Edge Bridge</span><span>200+ prints / day</span></div>
-  <div class="sail-lockup"><img src="/assets/sail-mark.svg" width="60" height="60" alt=""><span>SAIL</span></div>
-  <div class="sail-flow mono"><span>Queue</span><span>Plate check</span><span>Inventory</span><span>Assembly</span></div>
-</div>'''
     if slug == "apple":
         return '''<div class="apple-plate">
   <div class="plate-top mono"><span>Apple · Interconnect PD</span><span>Vision Pro · iPhone · iPad</span></div>
@@ -337,12 +331,8 @@ def render_somana():
     </div>
     <div class="somana-work-grid">
       <article class="somana-card">
-        <a class="somana-card-media media-sail-card" href="/sail/">
-          <div class="sail-plate somana-sail-plate">
-            <div class="plate-top mono"><span>MES &amp; Edge Bridge</span><span>200+ / day</span></div>
-            <div class="sail-lockup"><img src="/assets/sail-mark.svg" width="60" height="60" alt=""><span>SAIL</span></div>
-            <div class="sail-flow mono"><span>Queue</span><span>Check</span><span>Stock</span><span>Build</span></div>
-          </div>
+        <a class="somana-card-media media-sail-real" href="/sail/">
+          <img src="/assets/sail-real-screen.png" alt="SAIL manufacturing execution interface showing Bridge, FarmLoop, Bambu, Alerts, and MCP controls" width="1440" height="900" loading="eager" decoding="async">
         </a>
         <div class="somana-card-body">
           <span class="mono">Manufacturing software</span>
@@ -355,16 +345,16 @@ def render_somana():
       </article>
 
       <article class="somana-card">
-        <a class="somana-card-media media-paper" href="/grain-scale/">
-          <img src="/assets/forge--spool-weighing.webp" alt="Forge powered by Numenant spool weighing interface connected to the Wi-Fi filament scale" width="1500" height="960" loading="eager" decoding="async">
+        <a class="somana-card-media media-numenant" href="https://github.com/Works-Lab/numenant">
+          <img src="/assets/numenant-identity.webp" alt="Numenant mark and wordmark" width="1600" height="525" loading="eager" decoding="async">
         </a>
         <div class="somana-card-body">
-          <span class="mono">Fabrication stack &amp; embedded</span>
+          <span class="mono">Local-first systems foundation</span>
           <h3>Numenant</h3>
-          <p>Local-first hardware and fabrication platform combining a 700+ test Rust printer and calibration service, Forge operator UI, and an ESP32 Wi-Fi load-cell scale so material usage and calibration stay trackable.</p>
+          <p>The intelligence inside the work. One local-first foundation built to understand physical systems and act on them, powering Forge for fabrication and printer calibration alongside Hearth for local room climate and devices.</p>
           <div class="somana-card-links">
-            <a href="/grain-scale/">GRAIN &amp; Scale &rarr;</a>
             <a href="https://github.com/Works-Lab/numenant">Numenant on GitHub &rarr;</a>
+            <a href="/grain-scale/">GRAIN &amp; Scale &rarr;</a>
           </div>
         </div>
       </article>

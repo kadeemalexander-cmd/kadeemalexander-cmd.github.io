@@ -281,7 +281,7 @@ figure, h1, h2, h3, p, dl, dd { margin: 0; }
 .ramp-theme { color: var(--muted); font-size: .95rem; line-height: 1.4; }
 .ramp-points { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
 .ramp-points li { position: relative; padding-left: 1.15rem; color: var(--ink); font-size: 1.02rem; line-height: 1.52; }
-.ramp-points li::before { content: ""; position: absolute; left: 0; top: .62em; width: .38rem; height: .38rem; border-radius: 999px; background: var(--orange); }
+.ramp-points li::before { content: ""; position: absolute; left: 0; top: .68em; width: .35rem; height: 1px; background: var(--muted); }
 
 .somana-work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 1.25rem; }
 .somana-card { display: flex; flex-direction: column; min-width: 0; border-top: 1px solid var(--line); padding-top: 1rem; }
@@ -303,10 +303,10 @@ figure, h1, h2, h3, p, dl, dd { margin: 0; }
 .somana-card-links a { font-size: .9rem; font-weight: 620; color: var(--orange); text-decoration: none; }
 .somana-card-links a:hover { text-decoration: underline; text-underline-offset: .22em; }
 
-.somana-note { margin-top: clamp(2.5rem, 5vw, 3.75rem); padding: clamp(1.35rem, 3vw, 2rem); border: 1px solid var(--line); border-left: 3px solid var(--orange); border-radius: .35rem; background: #ecebe4; }
-.somana-note .mono { color: var(--orange); margin-bottom: .45rem; }
-.somana-note h2 { font-size: clamp(1.25rem, 2.2vw, 1.55rem); font-weight: 670; letter-spacing: -.03em; margin-bottom: .65rem; }
-.somana-note p { color: var(--muted); max-width: 56rem; font-size: .98rem; line-height: 1.58; }
+.somana-note { margin-top: clamp(2.5rem, 5vw, 3.75rem); padding-top: clamp(1.75rem, 3.5vw, 2.5rem); border-top: 1px solid var(--line); display: grid; grid-template-columns: minmax(11.5rem, .34fr) minmax(0, .66fr); gap: 1rem clamp(1.5rem, 4vw, 3.5rem); }
+.somana-note-head .mono { color: var(--muted); margin-bottom: .45rem; }
+.somana-note h2 { font-size: clamp(1.25rem, 2.2vw, 1.55rem); font-weight: 670; letter-spacing: -.03em; line-height: 1.15; }
+.somana-note p { color: var(--muted); max-width: 44rem; font-size: 1rem; line-height: 1.58; }
 
 .somana-reveal { opacity: 0; transform: translateY(6px); animation: somana-rise .35s cubic-bezier(.22, 1, .36, 1) forwards; }
 .somana-reveal.d2 { animation-delay: .04s; }
@@ -321,5 +321,5 @@ figure, h1, h2, h3, p, dl, dd { margin: 0; }
   .somana-card-media { aspect-ratio: 16 / 10; }
 }
 @media (max-width: 680px) {
-  .ramp-row { grid-template-columns: 1fr; gap: .75rem; }
+  .ramp-row, .somana-note { grid-template-columns: 1fr; gap: .75rem; }
 }

@@ -375,8 +375,10 @@ def render_somana():
   </section>
 
   <section id="followup-note" class="somana-note somana-reveal d4" aria-labelledby="followup-heading">
-    <p class="mono">One quick note from today</p>
-    <h2 id="followup-heading">On threaded inserts in SLA resin</h2>
+    <div class="somana-note-head">
+      <p class="mono">One quick note from today</p>
+      <h2 id="followup-heading">On threaded inserts in SLA resin</h2>
+    </div>
     <p>That question during the technical review stuck with me on the ride back, so I double-checked the material side. Because cured SLA resin is a thermoset, it will not reflow around heat-set brass inserts the way FDM thermoplastics do. Bonding inserts with epoxy or matching UV resin is common, though bore clearance gets finicky fast: too tight and pressing cracks the brittle part, too loose and alignment drifts. Where geometry allows, designing in captive hex nuts, through-bolts, or tougher engineering resins with controlled bore clearances avoids adhesive variability altogether. Appreciate the push on that one.</p>
   </section>
 </main>'''

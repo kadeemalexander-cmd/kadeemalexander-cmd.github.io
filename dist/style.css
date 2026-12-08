@@ -232,13 +232,14 @@ figure, h1, h2, h3, p, dl, dd { margin: 0; }
   .case-gallery img { height: auto; max-height: 24rem; }
   .hero-view { right: .75rem; top: .95rem; bottom: auto; font-size: .7rem; }
 }
-@media (max-width: 360px) {
-  .wrap { width: calc(100% - 1.75rem); }
-  .header-row { flex-wrap: wrap; gap: .15rem .5rem; padding-block: .45rem .15rem; }
-  .signature { gap: .35rem; font-size: .92rem; }
-  .signature-mark { width: 1.75rem; height: 1.75rem; }
-  .site-nav { width: 100%; justify-content: space-between; gap: .55rem; }
-  .hero h1 { font-size: clamp(2.5rem, 12vw, 2.8rem); }
+@media (max-width: 440px) {
+  .wrap { width: calc(100% - 2rem); }
+  .header-row { flex-wrap: wrap; gap: .15rem .75rem; padding-block: .55rem .2rem; }
+  .signature { gap: .45rem; font-size: .98rem; }
+  .signature-mark { width: 1.95rem; height: 1.95rem; }
+  .site-nav { width: 100%; justify-content: flex-start; gap: 1.15rem; }
+  .site-nav a { min-height: 2.25rem; }
+  .hero h1 { font-size: clamp(2.5rem, 11vw, 2.9rem); }
   .hero-caption { gap: .45rem; }
   .hero-caption .mono { letter-spacing: 0; }
 }
@@ -250,7 +251,7 @@ figure, h1, h2, h3, p, dl, dd { margin: 0; }
 .somana-main { max-width: 68rem; padding-bottom: 4.5rem; }
 .somana-hero { padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(2.25rem, 5vw, 3.5rem); border-bottom: 1px solid var(--line); }
 .somana-eyebrow { color: var(--muted); margin-bottom: 1.25rem; }
-.somana-eyebrow span { color: var(--orange); margin-inline: .4rem; }
+.somana-eyebrow .sep { color: var(--orange); margin-inline: .4rem; }
 .nowrap { white-space: nowrap; }
 .somana-hero h1 { font-size: clamp(2.6rem, 6vw, 4.75rem); line-height: .99; font-weight: 680; letter-spacing: -.048em; max-width: 15ch; }
 .somana-hero h1 span { color: var(--orange); }
@@ -294,10 +295,10 @@ figure, h1, h2, h3, p, dl, dd { margin: 0; }
 .somana-note h2 { font-size: clamp(1.25rem, 2.2vw, 1.55rem); font-weight: 670; letter-spacing: -.03em; margin-bottom: .65rem; }
 .somana-note p { color: var(--muted); max-width: 56rem; font-size: .98rem; line-height: 1.58; }
 
-.somana-reveal { opacity: 0; transform: translateY(10px); animation: somana-rise .55s cubic-bezier(.22, 1, .36, 1) forwards; }
-.somana-reveal.d2 { animation-delay: .08s; }
-.somana-reveal.d3 { animation-delay: .16s; }
-.somana-reveal.d4 { animation-delay: .24s; }
+.somana-reveal { opacity: 0; transform: translateY(6px); animation: somana-rise .35s cubic-bezier(.22, 1, .36, 1) forwards; }
+.somana-reveal.d2 { animation-delay: .04s; }
+.somana-reveal.d3 { animation-delay: .08s; }
+.somana-reveal.d4 { animation-delay: .12s; }
 @keyframes somana-rise {
   to { opacity: 1; transform: none; }
 }

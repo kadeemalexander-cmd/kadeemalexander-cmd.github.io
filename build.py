@@ -308,7 +308,7 @@ def render_somana():
 </html>'''
     content = '''<main id="main" class="wrap somana-main">
   <section class="somana-hero somana-reveal" aria-labelledby="somana-heading">
-    <p class="mono somana-eyebrow">For Somana <span>/</span> <span class="nowrap">Dec 8, 2026</span> <span>/</span> <span class="nowrap">401 Broadway</span></p>
+    <p class="mono somana-eyebrow">For Somana <span class="sep">/</span> <span class="nowrap">Dec 8, 2026</span> <span class="sep">/</span> <span class="nowrap">401 Broadway</span></p>
     <h1 id="somana-heading">Thanks for having me by today<span>.</span></h1>
     <div class="somana-lead">
       <p>Walking 401 Broadway with Fenton, Hunter, and Mihir today and digging into the mechanical and testing problems you are working on made the role click a lot faster than a call ever could.</p>

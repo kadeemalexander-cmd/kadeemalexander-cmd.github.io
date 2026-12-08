@@ -187,7 +187,7 @@ figure, h1, h2, h3, p, dl, dd { margin: 0; }
 .case-story article p { font-size: 1.0625rem; color: var(--muted); }
 .case-story article p + p { margin-top: .65rem; }
 .case-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; margin-bottom: 2.5rem; }
-.case-gallery figure:only-child { grid-column: 1 / -1; }
+.case-gallery figure:only-child, .case-gallery figure:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .case-gallery img { width: 100%; height: clamp(10rem, 30vw, 25rem); object-fit: contain; padding: .5rem; background: #e5e5dd; border-radius: .45rem; }
 .case-gallery img[src$=".svg"] { height: auto; min-height: 5.5rem; padding: 1.25rem; }
 .case-next { border-top: 1px solid var(--line); margin-bottom: 3rem; }

@@ -10,10 +10,10 @@
   <meta property="og:title" content="Kadeem Alexander for Somana">
   <meta property="og:description" content="First 90 days and relevant hardware, manufacturing, and testing work for the Somana team.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://kadeem.nyc/assets/oto--assembled.webp">
+  <meta property="og:image" content="https://kadeem.nyc/assets/varyn-fea--wall-contact-10kg.webp">
   <link rel="icon" href="/assets/portfolio-icon.png" type="image/png" sizes="64x64">
-  <link rel="stylesheet" href="/style.css?v=2f1ac9558d">
-  <script src="/site.js?v=2f1ac9558d" defer></script>
+  <link rel="stylesheet" href="/style.css?v=96d50214c1">
+  <script src="/site.js?v=96d50214c1" defer></script>
   <meta name="robots" content="noindex, nofollow">
 
 </head>
@@ -32,8 +32,8 @@
   </div>
 </header><main id="main" class="wrap somana-main">
   <section class="somana-hero somana-reveal" aria-labelledby="somana-heading">
-    <p class="mono somana-eyebrow">For Somana <span class="sep">/</span> <span class="nowrap">Dec 8, 2026</span> <span class="sep">/</span> <span class="nowrap">401 Broadway</span></p>
-    <h1 id="somana-heading">Thanks for having me by today<span>.</span></h1>
+    <p class="mono somana-eyebrow">For Somana <span class="sep">/</span> <span class="nowrap">Dec 8, 2026</span></p>
+    <h1 id="somana-heading">Thanks for having me by today<span>!</span></h1>
     <div class="somana-lead">
       <p>Walking the Somana office with Mihir today and digging into some of the problems you are working on has me so excited for what I can offer.</p>
       <p>Instead of just sending a standard thank you note, I put together a rough sketch of how I would ramp up over the first 90 days, along with a few projects that map closest to the fabrication, lab, and hardware reliability work we talked through. Obviously I have not seen the internal bottlenecks up close yet, so take this as a starting point based on today.</p>
@@ -94,36 +94,38 @@
   <section id="work" class="somana-section somana-reveal d3" aria-labelledby="somana-work-heading">
     <div class="somana-section-head">
       <h2 id="somana-work-heading">Relevant work</h2>
-      <p class="mono">Fabrication, testing &amp; mechanical design</p>
+      <p class="mono">Manufacturing systems, fabrication &amp; mechanical design</p>
     </div>
     <div class="somana-work-grid">
       <article class="somana-card">
-        <a class="somana-card-media media-paper" href="/sail/">
-          <img src="/assets/forge--spool-weighing.webp" alt="Forge spool weighing screen connected to the Wi-Fi filament scale" width="1500" height="960" loading="eager" decoding="async">
+        <a class="somana-card-media media-sail-card" href="/sail/">
+          <div class="sail-plate somana-sail-plate">
+            <div class="plate-top mono"><span>MES &amp; Edge Bridge</span><span>200+ / day</span></div>
+            <div class="sail-lockup"><img src="/assets/sail-mark.svg" width="60" height="60" alt=""><span>SAIL</span></div>
+            <div class="sail-flow mono"><span>Queue</span><span>Check</span><span>Stock</span><span>Build</span></div>
+          </div>
         </a>
         <div class="somana-card-body">
-          <span class="mono">Manufacturing ops &amp; embedded</span>
-          <h3>SAIL &amp; GRAIN Scale</h3>
-          <p>Built a print-floor execution system connecting queues, plate-clear safety checks, part revisions, and stock records, alongside an ESP32 and HX711 Wi-Fi filament scale to make shop-floor iteration trackable.</p>
+          <span class="mono">Manufacturing software</span>
+          <h3>SAIL</h3>
+          <p>Full-stack manufacturing execution system and offline-resilient edge bridge connecting print queues, plate-clear safety interlocks, live chamber cameras, part revisions, and assembly stock at 200+ prints a day.</p>
           <div class="somana-card-links">
             <a href="/sail/">SAIL case study &rarr;</a>
-            <a href="/grain-scale/">GRAIN Scale &rarr;</a>
           </div>
         </div>
       </article>
 
       <article class="somana-card">
-        <a class="somana-card-media media-neutral" href="/oto/">
-          <img src="/assets/oto--assembled.webp" alt="Assembled motorized OTO whiteboard cleaner prototype beside its CAD model" width="1200" height="505" loading="eager" decoding="async">
+        <a class="somana-card-media media-paper" href="/grain-scale/">
+          <img src="/assets/forge--spool-weighing.webp" alt="Forge powered by Numenant spool weighing interface connected to the Wi-Fi filament scale" width="1500" height="960" loading="eager" decoding="async">
         </a>
         <div class="somana-card-body">
-          <span class="mono">Mechatronics &amp; field reliability</span>
-          <h3>OTO, Swifty Fleet &amp; Apple</h3>
-          <p>Hands-on mechanical builds, root-cause failure fixes (like re-orienting a fracturing flight-hardware hatch lock), automated USB-C tensile and shear test rigs at Apple, and a motorized rack-and-pinion mechatronics prototype.</p>
+          <span class="mono">Fabrication stack &amp; embedded</span>
+          <h3>Numenant</h3>
+          <p>Local-first hardware and fabrication platform combining a 700+ test Rust printer and calibration service, Forge operator UI, and an ESP32 Wi-Fi load-cell scale so material usage and calibration stay trackable.</p>
           <div class="somana-card-links">
-            <a href="/oto/">OTO &rarr;</a>
-            <a href="/swifty/">Swifty &rarr;</a>
-            <a href="/apple/">Apple &rarr;</a>
+            <a href="/grain-scale/">GRAIN &amp; Scale &rarr;</a>
+            <a href="https://github.com/Works-Lab/numenant">Numenant on GitHub &rarr;</a>
           </div>
         </div>
       </article>
@@ -133,13 +135,11 @@
           <img src="/assets/varyn-fea--wall-contact-10kg.webp" alt="Displacement and principal stress contours from the Varyn 10 kg wall-contact FEA study" width="1600" height="850" loading="eager" decoding="async">
         </a>
         <div class="somana-card-body">
-          <span class="mono">CAD, FEA &amp; additive DFM</span>
-          <h3>Varyn &amp; Greyfold Hardware</h3>
-          <p>End-to-end physical product design in Fusion 360 and build123d, comparing fixed vs. wall-contact load paths in 10 kg FEA and tuning multi-material FDM clearances, press-fit magnet pockets, and support-free print geometry.</p>
+          <span class="mono">Mechanical design &amp; FEA</span>
+          <h3>Varyn</h3>
+          <p>Printed wall shelf and modular mount engineered in CAD and validated with a 10 kg wall-contact structural FEA study comparing fixed constraints against real wall bearing and fastener stress concentrations.</p>
           <div class="somana-card-links">
             <a href="/varyn/">Varyn &amp; FEA &rarr;</a>
-            <a href="/mono/">MONO &rarr;</a>
-            <a href="/nashra/">NASHRA &rarr;</a>
           </div>
         </div>
       </article>

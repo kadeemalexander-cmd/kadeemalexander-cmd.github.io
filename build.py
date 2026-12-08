@@ -332,7 +332,7 @@ def render_somana():
     <div class="somana-work-grid">
       <article class="somana-card">
         <a class="somana-card-media media-sail-real" href="/sail/">
-          <img src="/assets/sail-real-screen.png" alt="SAIL manufacturing execution interface showing Bridge, FarmLoop, Bambu, Alerts, and MCP controls" width="1440" height="900" loading="eager" decoding="async">
+          <img src="/assets/sail-real-screen.png" alt="SAIL live printer control interface with WebRTC chamber camera, unload interlock, AMS filaments, nozzle setup, and Print Eye" width="1440" height="900" loading="eager" decoding="async">
         </a>
         <div class="somana-card-body">
           <span class="mono">Manufacturing software</span>
@@ -354,7 +354,6 @@ def render_somana():
           <p>The intelligence inside the work. One local-first foundation built to understand physical systems and act on them, powering Forge for fabrication and printer calibration alongside Hearth for local room climate and devices.</p>
           <div class="somana-card-links">
             <a href="https://github.com/Works-Lab/numenant">Numenant on GitHub &rarr;</a>
-            <a href="/grain-scale/">GRAIN &amp; Scale &rarr;</a>
           </div>
         </div>
       </article>

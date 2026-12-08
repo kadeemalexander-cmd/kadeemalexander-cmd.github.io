@@ -32,8 +32,8 @@ PROJECTS = [
         slug="sail", name="SAIL", category="Manufacturing software", context="Near Space Labs",
         description="Full-stack manufacturing execution connecting printers, plate-clear safety interlocks, inventory, and assembly at 200+ prints a day.",
         role="Architecture, hardware bridge & software", status="In production", featured=True,
-        media=("sail-real-screen.png", "SAIL manufacturing execution interface showing Bridge, FarmLoop, Bambu, Alerts, and MCP controls", 1440, 900),
-        caption="SAIL operator interface and local edge bridge settings (synthetic workspace).",
+        media=("sail-real-screen.png", "SAIL live printer control interface with WebRTC chamber camera, unload interlock, AMS filaments, nozzle setup, and Print Eye", 1440, 900),
+        caption="SAIL live printer control view with WebRTC chamber camera, unload interlock, power telemetry, and Print Eye.",
         sections=[
             ("Start with the print floor", [
                 "I built SAIL to follow a flight part from the print queue through inventory and assembly across a 4-printer farm running 200+ prints a day. Working on the floor showed exactly which handoffs broke across separate tools.",

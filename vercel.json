@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/lime", "destination": "https://greyfoldco.com/lime/" },
+    { "source": "/lime/:path*", "destination": "https://greyfoldco.com/lime/:path*" }
+  ]
+}
